@@ -1,4 +1,25 @@
-# LF2G, Logic Flow To Growth
+# LF2G — Logic Flow To Growth
+
+**Tecnología práctica para crecer con orden.**
+
+LF2G (Logic Flow To Growth) es una consultoría tecnológica fundada por Luis Forero en Monterrey, México. Ayudamos a pequeñas y medianas empresas a mejorar su operación mediante software a la medida, integraciones de sistemas, automatización de procesos y consultoría tecnológica. Partimos del diagnóstico del proceso real y trabajamos por etapas.
+
+### Servicios
+
+- [Software a la medida](https://lf2g.com/servicios/software-a-la-medida): aplicaciones web, sistemas internos, portales, dashboards y flujos de aprobación.
+- [Integraciones y automatización](https://lf2g.com/servicios/integraciones-y-automatizacion): APIs REST, webhooks, conexión de ERP, CRM, POS y facturación, sincronización de datos y reducción de capturas duplicadas.
+- [Consultoría tecnológica](https://lf2g.com/servicios/consultoria-tecnologica): diagnóstico de procesos, definición de requerimientos, evaluación de herramientas y hoja de ruta tecnológica.
+- [Diseño de websites y landing pages](https://lf2g.com/servicios/diseno-de-landing-pages): páginas orientadas a captar solicitudes y conectarlas con correo, WhatsApp o CRM.
+
+### Proyectos públicos
+
+- [EInvoice México](https://lf2g.com/proyectos#einvoicemexico): API REST que adapta los datos del punto de venta y los envía al proveedor que emite el CFDI 4.0.
+- [StickerAlbum](https://lf2g.com/proyectos#stickerbook): aplicación web para gestionar colecciones de estampas e identificar oportunidades de intercambio entre usuarios.
+- [PencaTime](https://lf2g.com/proyectos#pencatime): plataforma web para administrar torneos de pronósticos deportivos, resultados y clasificaciones.
+
+[Conoce los proyectos de LF2G](https://lf2g.com/proyectos) · [Cuéntanos qué proceso quieres mejorar](https://lf2g.com/contacto)
+
+## About LF2G
 
 LF2G is a technology consulting and custom software company focused on helping small and mid-sized businesses improve operations, connect systems, and reduce manual work through practical, tailored solutions.
 
@@ -63,6 +84,10 @@ This can include:
 - Requirements definition
 - Technology roadmap recommendations
 - Prioritization of improvement opportunities
+
+### Websites and Landing Pages
+
+We build business websites and landing pages that connect inquiries with email, WhatsApp, CRM or internal follow-up processes as part of a wider operational solution.
 
 ## How We Work
 
@@ -131,8 +156,9 @@ LF2G is a strong fit for businesses that:
 
 If your company needs to improve processes, connect systems, or automate operations, LF2G can help define and deliver a clear solution.
 
-- Website: [lf2g.com](https://lf2g.com)
-- Email: contact@lf2g.com
+- Website: [lf2g.com](https://lf2g.com/)
+- Email: [contact@lf2g.com](mailto:contact@lf2g.com)
+- LinkedIn: [LF2G — Logic Flow To Growth](https://www.linkedin.com/company/lf2g/)
 
 ---
 
