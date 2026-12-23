@@ -13,7 +13,7 @@ LF2G (Logic Flow To Growth) es una consultoría tecnológica fundada por Luis Fo
 
 ### Proyectos públicos
 
-- [EInvoice México](https://lf2g.com/proyectos#einvoicemexico): API REST que adapta los datos del punto de venta y los envía al proveedor que emite el CFDI 4.0.
+- [EInvoice México](https://lf2g.com/proyectos/einvoice-mexico): API REST que conecta el punto de venta con un proveedor de facturación electrónica CFDI 4.0. [Caso técnico en GitHub](einvoice-mexico.md), con arquitectura y pruebas locales documentadas.
 - [StickerAlbum](https://lf2g.com/proyectos#stickerbook): aplicación web para gestionar colecciones de estampas e identificar oportunidades de intercambio entre usuarios.
 - [PencaTime](https://lf2g.com/proyectos#pencatime): plataforma web para administrar torneos de pronósticos deportivos, resultados y clasificaciones.
 
