@@ -165,3 +165,9 @@ If your company needs to improve processes, connect systems, or automate operati
 
 **LF2G**  
 *Technology consulting and custom software for practical business growth.*
+
+
+## Recursos y guías
+
+- [¿Cuándo conviene dejar Excel y desarrollar software a la medida?](https://lf2g.com/recursos/cuando-reemplazar-excel-por-software-a-la-medida). Criterios operativos, opciones y transición por etapas. [Guía técnica en GitHub](cuando-reemplazar-excel-por-software-a-la-medida.md).
+- [Todos los recursos de LF2G](https://lf2g.com/recursos).
