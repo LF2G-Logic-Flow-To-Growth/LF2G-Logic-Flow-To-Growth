@@ -171,4 +171,5 @@ If your company needs to improve processes, connect systems, or automate operati
 
 - [¿Cuándo conviene dejar Excel y desarrollar software a la medida?](https://lf2g.com/recursos/cuando-reemplazar-excel-por-software-a-la-medida). Criterios operativos, opciones y transición por etapas. [Guía técnica en GitHub](cuando-reemplazar-excel-por-software-a-la-medida.md).
 - [Cómo decidir qué procesos administrativos automatizar primero](https://lf2g.com/recursos/que-procesos-automatizar-primero). Matriz de priorización y criterios para un piloto medible. [Guía técnica en GitHub](que-procesos-automatizar-primero.md).
+- [Cómo diseñar un formulario inteligente de cotización](https://lf2g.com/recursos/como-disenar-un-formulario-inteligente-de-cotizacion). Prueba preguntas condicionales en transporte, fabricación y energía solar. [Guía técnica en GitHub](como-disenar-un-formulario-inteligente-de-cotizacion.md).
 - [Todos los recursos de LF2G](https://lf2g.com/recursos).
